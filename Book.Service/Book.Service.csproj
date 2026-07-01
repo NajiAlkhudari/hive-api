@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <!-- مكتبات إضافية للخدمات -->
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="12.0.1" />
+    <PackageReference Include="MailKit" Version="4.14.1" />
+      <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="9.0.3" />
+      <PackageReference Include="Microsoft.IdentityModel.Tokens" Version="8.14.0" />
+      <PackageReference Include="MimeKit" Version="4.14.0" />
+      <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.14.0" />
+
+  </ItemGroup>
+
+  <!-- ربط الطبقات الأخرى -->
+  <ItemGroup>
+    <ProjectReference Include="..\Book.Common\Book.Common.csproj" />
+    <ProjectReference Include="..\Book.Repository\Book.Repository.csproj" />
+  </ItemGroup>
+
+</Project>
